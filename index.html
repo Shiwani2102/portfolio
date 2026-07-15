@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- SEO Meta Tags -->
+    <title>Shiwani Angel K | Portfolio | B.Tech IT Student & Software Developer</title>
+    <meta name="description" content="Portfolio of Shiwani Angel K, B.Tech IT student, Software Developer, and Computer Vision enthusiast. Explore projects, skills, and certifications." />
+    <meta name="keywords" content="Shiwani Angel, Portfolio, B.Tech IT, Software Developer, Python, Computer Vision, Coimbatore, Coimbatore developer" />
+    <meta name="author" content="Shiwani Angel K" />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <!-- Premium Backdrop Gradients -->
+    <div class="glow-bg">
+      <div class="glow-orb orb-1"></div>
+      <div class="glow-orb orb-2"></div>
+      <div class="glow-orb orb-3"></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="customCursor"></div>
+    <div class="custom-cursor-dot" id="customCursorDot"></div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#home" class="logo" id="navLogo">
+          <span class="logo-accent">&lt;</span>Shiwani <span class="logo-accent">/&gt;</span>
+        </a>
+        <nav class="nav-menu" id="navMenu">
+          <a href="#home" class="nav-link active" id="linkHome">Home</a>
+          <a href="#about" class="nav-link" id="linkAbout">About</a>
+          <a href="#skills" class="nav-link" id="linkSkills">Skills</a>
+          <a href="#projects" class="nav-link" id="linkProjects">Projects</a>
+          <a href="#certifications" class="nav-link" id="linkCertifications">Certifications</a>
+          <a href="#contact" class="nav-link" id="linkContact">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light theme">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <a href="#contact" class="btn-connect" id="btnConnect">Let's Connect</a>
+          <button class="menu-hamburger" id="menuHamburger" aria-label="Open navigation menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero-section section-padding">
+        <div class="container hero-container">
+          <div class="hero-content">
+            <span class="hero-tagline scroll-anim" id="heroTagline">👋 Welcome to my digital portfolio</span>
+            <h1 class="hero-title scroll-anim" id="heroTitle">
+              Hi,I'm <span class="gradient-text">Shiwani Angel</span>
+            </h1>
+            <h2 class="hero-subtitle scroll-anim" id="heroSubtitle">
+              Iam a <span class="typewriter" id="typewriter"></span><span class="cursor">&nbsp;</span>
+            </h2>
+            <p class="hero-desc scroll-anim" id="heroDesc">
+              Second-year B.Tech Information Technology student at Coimbatore, Tamil Nadu. Passionate about software development, problem-solving, and building high-performance systems with clean architecture.
+            </p>
+            <div class="hero-buttons scroll-anim" id="heroButtons">
+              <a href="#projects" class="btn btn-primary" id="btnExplore">
+                Explore Projects <i class="fa-solid fa-arrow-right icon-right"></i>
+              </a>
+              <a href="#contact" class="btn btn-secondary" id="btnGetResume">
+                Get In Touch <i class="fa-solid fa-envelope icon-right"></i>
+              </a>
+            </div>
+            <div class="hero-socials scroll-anim" id="heroSocials">
+              <a href="https://github.com/Shiwani2102" target="_blank" class="social-icon" aria-label="GitHub Profile" id="gitHubHero">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/shiwani-angel-5813ab376" target="_blank" class="social-icon" aria-label="LinkedIn Profile" id="linkedInHero">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="mailto:babyangelmuthu21@gmail.com" class="social-icon" aria-label="Send Email" id="emailHero">
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+              <a href="tel:+918754128409" class="social-icon" aria-label="Call Phone" id="phoneHero">
+                <i class="fa-solid fa-phone"></i>
+              </a>
+            </div>
+          </div>
+          
+          <div class="hero-visual scroll-anim" id="heroVisual">
+            <div class="avatar-card-wrapper">
+              <div class="avatar-card">
+                <div class="avatar-img-container">
+                  <img src="./src/assets/images/shiw.JPG" alt="Shiwani Angel K" class="avatar-img" id="avatarImg" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About & Education Section -->
+      <section id="about" class="about-section section-padding">
+        <div class="container">
+          <div class="section-header scroll-anim" id="aboutHeader">
+            <span class="sub-title">Who I Am</span>
+            <h2 class="section-title">About & Education</h2>
+            <div class="section-divider"></div>
+          </div>
+          
+          <div class="about-grid">
+            <div class="about-left scroll-anim" id="aboutBio">
+              <h3 class="about-heading">An Aspiring IT Professional</h3>
+              <p class="about-para">
+                I am a second-year B.Tech Information Technology student with a strong academic foundation (CGPA: 9.30). I enjoy writing algorithms in Python, structuring robust databases using SQL, and exploring the frontiers of computer vision.
+              </p>
+              <p class="about-para">
+                My coding philosophy is based on writing clean, scalable code that solves real-world challenges. Beyond tech, I love collaborating in hackathons, learning new frameworks, and refining my soft skills to deliver great products.
+              </p>
+              
+              <div class="stats-grid">
+                <div class="stat-card" id="statCgpa">
+                  <div class="stat-num" data-val="9.30">0.00</div>
+                  <div class="stat-label">B.Tech CGPA</div>
+                </div>
+                <div class="stat-card" id="statXII">
+                  <div class="stat-num" data-val="97.59">0.00</div>
+                  <div class="stat-label">Class XII %</div>
+                </div>
+                <div class="stat-card" id="statX">
+                  <div class="stat-num" data-val="97.20">0.00</div>
+                  <div class="stat-label">Class X %</div>
+                </div>
+              </div>
+
+              <div class="soft-skills-container">
+                <h4 class="about-subheading">Soft Skills</h4>
+                <div class="skills-tags">
+                  <span class="skill-tag"><i class="fa-solid fa-brain"></i> Problem Solving</span>
+                  <span class="skill-tag"><i class="fa-solid fa-users"></i> Teamwork</span>
+                  <span class="skill-tag"><i class="fa-solid fa-comments"></i> Communication</span>
+                  <span class="skill-tag"><i class="fa-solid fa-clock"></i> Time Management</span>
+                  <span class="skill-tag"><i class="fa-solid fa-arrows-spin"></i> Adaptability</span>
+                </div>
+              </div>
+
+              <div class="languages-container">
+                <h4 class="about-subheading">Languages</h4>
+                <div class="languages-flex">
+                  <div class="lang-pill">
+                    <span class="lang-name">English</span>
+                    <span class="lang-level">Professional</span>
+                  </div>
+                  <div class="lang-pill">
+                    <span class="lang-name">Tamil</span>
+                    <span class="lang-level">Native</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="about-right scroll-anim" id="aboutEducation">
+              <h3 class="about-heading">My Academic Timeline</h3>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-date">2024 - Present</div>
+                  <div class="timeline-content">
+                    <h4>Bachelor of Technology (IT)</h4>
+                    <p class="timeline-org">Coimbatore, Tamil Nadu</p>
+                    <p class="timeline-details">Currently in II Year. Maintaining a high academic standing with an overall <strong>CGPA of 9.30</strong>.</p>
+                  </div>
+                </div>
+                
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-date">2022 - 2024</div>
+                  <div class="timeline-content">
+                    <h4>Higher Secondary School (XII)</h4>
+                    <p class="timeline-org">Board of Secondary Education</p>
+                    <p class="timeline-details">Completed with a stellar score of <strong>97.59%</strong>. Focused on Computer Science and Mathematics.</p>
+                  </div>
+                </div>
+                
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-date">2020 - 2022</div>
+                  <div class="timeline-content">
+                    <h4>Secondary School (X)</h4>
+                    <p class="timeline-org">Board of Secondary Education</p>
+                    <p class="timeline-details">Graduated with a score of <strong>97.20%</strong>.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="skills-section section-padding">
+        <div class="container">
+          <div class="section-header scroll-anim" id="skillsHeader">
+            <span class="sub-title">Expertise</span>
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="section-divider"></div>
+          </div>
+          
+          <div class="skills-grid">
+            <!-- Skill Category 1 -->
+            <div class="skill-category-card scroll-anim" id="skillCardLang">
+              <div class="skill-cat-header">
+                <div class="skill-cat-icon icon-blue">
+                  <i class="fa-solid fa-terminal"></i>
+                </div>
+                <h3>Programming</h3>
+              </div>
+              <ul class="skills-list">
+                <li>
+                  <div class="skill-info">
+                    <span>Python</span>
+                    <span>Advanced</span>
+                  </div>
+                  <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 85%"></div></div>
+                </li>
+                <li>
+                  <div class="skill-info">
+                    <span>C Language</span>
+                    <span>Intermediate</span>
+                  </div>
+                  <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 75%"></div></div>
+                </li>
+              </ul>
+            </div>
+            
+            <!-- Skill Category 2 -->
+            <div class="skill-category-card scroll-anim" id="skillCardWeb">
+              <div class="skill-cat-header">
+                <div class="skill-cat-icon icon-purple">
+                  <i class="fa-solid fa-globe"></i>
+                </div>
+                <h3>Web Technologies</h3>
+              </div>
+              <ul class="skills-list">
+                <li>
+                  <div class="skill-info">
+                    <span>HTML5</span>
+                    <span>Intermediate</span>
+                  </div>
+                  <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 80%"></div></div>
+                </li>
+                <li>
+                  <div class="skill-info">
+                    <span>CSS3 & Modern Styling</span>
+                    <span>Intermediate</span>
+                  </div>
+                  <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 75%"></div></div>
+                </li>
+              </ul>
+            </div>
+            
+            <!-- Skill Category 3 -->
+            <div class="skill-category-card scroll-anim" id="skillCardDb">
+              <div class="skill-cat-header">
+                <div class="skill-cat-icon icon-cyan">
+                  <i class="fa-solid fa-database"></i>
+                </div>
+                <h3>Database Systems</h3>
+              </div>
+              <ul class="skills-list">
+                <li>
+                  <div class="skill-info">
+                    <span>SQL / Databases</span>
+                    <span>Intermediate</span>
+                  </div>
+                  <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 80%"></div></div>
+                </li>
+              </ul>
+            </div>
+            
+            <!-- Skill Category 4 -->
+            <div class="skill-category-card scroll-anim" id="skillCardTools">
+              <div class="skill-cat-header">
+                <div class="skill-cat-icon icon-orange">
+                  <i class="fa-solid fa-screwdriver-wrench"></i>
+                </div>
+                <h3>Tools & Versioning</h3>
+              </div>
+              <ul class="skills-list">
+                <li>
+                  <div class="skill-info">
+                    <span>Git & GitHub</span>
+                    <span>Intermediate</span>
+                  </div>
+                  <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 80%"></div></div>
+                </li>
+                <li>
+                  <div class="skill-info">
+                    <span>MS Excel</span>
+                    <span>Advanced</span>
+                  </div>
+                  <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 90%;"></div></div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="projects-section section-padding">
+        <div class="container">
+          <div class="section-header scroll-anim" id="projectsHeader">
+            <span class="sub-title">My Works</span>
+            <h2 class="section-title">Academic & Personal Projects</h2>
+            <div class="section-divider"></div>
+          </div>
+          
+          <!-- Projects Filter Controls -->
+          <div class="projects-filter scroll-anim" id="projectsFilter">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="python">Python & C</button>
+            <button class="filter-btn" data-filter="web">Web & SQL</button>
+          </div>
+          
+          <!-- Projects Grid -->
+          <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card scroll-anim" data-category="web" id="projectHostel">
+              <div class="project-img-wrapper">
+                <img src="./src/assets/images/project-hostel.png" alt="Smart Hostel Management Dashboard" class="project-img" />
+                <div class="project-overlay">
+                  <a href="#contact" class="project-link" aria-label="Request code demo"><i class="fa-solid fa-code"></i></a>
+                </div>
+              </div>
+              <div class="project-details">
+                <div class="project-tags">
+                  <span class="proj-tag">Python</span>
+                  <span class="proj-tag">SQL</span>
+                  <span class="proj-tag">Database</span>
+                </div>
+                <h3 class="project-name">Smart Hostel Management System</h3>
+                <p class="project-desc">
+                  Developed an administration database solution to manage student details, room allocations, hostel assets, and fee receipts. It improves tracking efficiency and reduces manual paperwork.
+                </p>
+                <div class="project-features">
+                  <span><i class="fa-solid fa-circle-check"></i> Room status log</span>
+                  <span><i class="fa-solid fa-circle-check"></i> Automated billing</span>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Project 2 -->
+            <div class="project-card scroll-anim" data-category="python" id="projectGesture">
+              <div class="project-img-wrapper">
+                <img src="./src/assets/images/project-gesture.png" alt="Gesture Controlled Painting concept" class="project-img" />
+                <div class="project-overlay">
+                  <a href="#contact" class="project-link" aria-label="Request code demo"><i class="fa-solid fa-code"></i></a>
+                </div>
+              </div>
+              <div class="project-details">
+                <div class="project-tags">
+                  <span class="proj-tag">Python</span>
+                  <span class="proj-tag">OpenCV</span>
+                  <span class="proj-tag">MediaPipe</span>
+                </div>
+                <h3 class="project-name">Gesture Controlled Painting</h3>
+                <p class="project-desc">
+                  Built a computer vision application that tracks finger movements through a camera feed. It translates spatial motion to drawing actions on a virtual canvas without any physical input device.
+                </p>
+                <div class="project-features">
+                  <span><i class="fa-solid fa-circle-check"></i> Real-time hand tracking</span>
+                  <span><i class="fa-solid fa-circle-check"></i> Dynamic canvas colors</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certifications Section -->
+      <section id="certifications" class="certs-section section-padding">
+        <div class="container">
+          <div class="section-header scroll-anim" id="certsHeader">
+            <span class="sub-title">Achievements</span>
+            <h2 class="section-title">Certifications & Hackathons</h2>
+            <div class="section-divider"></div>
+          </div>
+          
+          <div class="certs-grid">
+            <!-- Hackathon Participation -->
+            <div class="cert-card scroll-anim" id="certIBM">
+              <div class="cert-glow"></div>
+              <div class="cert-icon-container">
+                <i class="fa-solid fa-trophy"></i>
+              </div>
+              <h3 class="cert-title">IBM BOB Hackathon</h3>
+              <p class="cert-org">IBM India</p>
+              <div class="cert-meta">
+                <span class="cert-badge">Participation Certificate</span>
+              </div>
+              <p class="cert-desc">
+                Engaged in a fast-paced development sprint, working in teams to prototype IT-oriented solutions under professional mentorship.
+              </p>
+            </div>
+            
+            <!-- Udemy Certification -->
+            <div class="cert-card scroll-anim" id="certUdemy">
+              <div class="cert-glow"></div>
+              <div class="cert-icon-container">
+                <i class="fa-solid fa-certificate"></i>
+              </div>
+              <h3 class="cert-title">Programming & Development Course</h3>
+              <p class="cert-org">Udemy</p>
+              <div class="cert-meta">
+                <span class="cert-badge">Credential Verified</span>
+              </div>
+              <p class="cert-desc">
+                Completed industry-standard curriculum covering logic building, algorithms, and application foundations.
+              </p>
+              <a href="https://www.udemy.com/certificate/UC-7dbc996d-993c-4019-9396-e634df6dd7ae/" target="_blank" class="cert-link-btn" id="btnVerifyUdemy">
+                Verify Certificate <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact-section section-padding">
+        <div class="container">
+          <div class="section-header scroll-anim" id="contactHeader">
+            <span class="sub-title">Get in Touch</span>
+            <h2 class="section-title">Contact Me</h2>
+            <div class="section-divider"></div>
+          </div>
+          
+          <div class="contact-grid">
+            <!-- Left Info Panel -->
+            <div class="contact-info-panel scroll-anim" id="contactInfo">
+              <h3 class="contact-panel-heading">Let's Discuss Opportunities</h3>
+              <p class="contact-panel-desc">
+                I'm always open to talking about software development projects, hackathons, internship roles, or general tech topics. Drop a message!
+              </p>
+              
+              <div class="contact-methods">
+                <div class="contact-method-item">
+                  <div class="method-icon"><i class="fa-solid fa-envelope"></i></div>
+                  <div class="method-details">
+                    <span>Email me</span>
+                    <a href="mailto:babyangelmuthu21@gmail.com" id="emailVal">babyangelmuthu21@gmail.com</a>
+                  </div>
+                  <button class="copy-btn" data-copy="babyangelmuthu21@gmail.com" aria-label="Copy email address" id="copyEmail"><i class="fa-regular fa-copy"></i></button>
+                </div>
+                
+                <div class="contact-method-item">
+                  <div class="method-icon"><i class="fa-solid fa-phone"></i></div>
+                  <div class="method-details">
+                    <span>Call / WhatsApp</span>
+                    <a href="tel:+918754128409" id="phoneVal">+91 8754128409</a>
+                  </div>
+                  <button class="copy-btn" data-copy="+918754128409" aria-label="Copy phone number" id="copyPhone"><i class="fa-regular fa-copy"></i></button>
+                </div>
+                
+                <div class="contact-method-item">
+                  <div class="method-icon"><i class="fa-solid fa-location-dot"></i></div>
+                  <div class="method-details">
+                    <span>Location</span>
+                    <p>Coimbatore, Tamil Nadu, India</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Right Form Panel -->
+            <div class="contact-form-panel scroll-anim" id="contactFormContainer">
+              <form id="contactForm" class="contact-form">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="Name" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" placeholder="example@gmail.com" required />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="subject">Subject</label>
+                  <input type="text" id="subject" name="subject" placeholder="Collaboration / Inquiry" required />
+                </div>
+                <div class="form-group">
+                  <label for="message">Message</label>
+                  <textarea id="message" name="message" rows="5" placeholder="Hi Shiwani, I have an enquiry..." required></textarea>
+                </div>
+                <button type="submit" class="submit-btn" id="btnSubmitForm">
+                  <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+                </button>
+                <div class="form-status" id="formStatus"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-container">
+        <div class="footer-logo">
+          <span>&lt;</span>Shiwani <span class="logo-accent">/&gt;</span>
+        </div>
+        <p class="footer-copy">&copy; 2026 Shiwani Angel K. Portfolio website.</p>
+        <div class="footer-socials">
+          <a href="https://github.com/Shiwani2102" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/shiwani-angel-5813ab376" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modules injection for bundling -->
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
